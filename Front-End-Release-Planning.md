@@ -17,7 +17,7 @@
       - UC1.2.5.2: A quiz result can involve a mark and feedbacks.
   - UC1.3: A quiz has status including "open/closed", "attempts",  "final (current) result" and deadline.
     - UC1.3.1: A quiz cannot be attempted if the quiz is closed or run out of "attempts".
-    - UC1.3.2: Attempts (clickable) shows the results of each attempt.
+    - UC1.3.2: Attempts (clickable) show the results of each attempt.
     - UC1.3.3: A final result shows the mark of the quiz, with grading policy.
     - UC1.3.4: A deadline includes a starting date and closing date.
 ### Release 2
