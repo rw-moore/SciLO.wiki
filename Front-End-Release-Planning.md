@@ -1,6 +1,6 @@
 ## Release 1
 - UC1: Create a quiz.
-  - UC1.1: Create a question in a question bank.
+  - UC1.1: Create a question in a question bank. [document](https://github.com/rw-moore/SciLO/wiki/Back-Api-Documents#create-a-question)
     - UC1.1.1: A question has a title (ID, unique).
     - UC1.1.2: A question has tags of catagory.
     - UC1.1.3: A question has a question body including one or more components.
