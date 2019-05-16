@@ -1,6 +1,6 @@
 
 
-# HOW TO CREATE A QUESTION WITH RESPONSES
+# CREATE A QUESTION
 
 ### As a user, I want to create a question with new responses and answers
 
