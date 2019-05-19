@@ -12,6 +12,14 @@ The `grade_policy` is a dict with four keys `penalty_per_try`, `penalty_type`, `
    "title":"ez2",
    "background":"some sample math questions",
    "weight":100,
+   "tags": [
+     {
+       "name": "ez"
+     },
+     {
+       "name": "math"
+     }
+   ]
    "responses":[  
       {  
          "rtype":{  
