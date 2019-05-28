@@ -4,8 +4,6 @@
 <details><summary>/question/</summary>
 <p>
 
-#### Create A Question
-
 ```json
 {
   "title": "Mock Question 2",
