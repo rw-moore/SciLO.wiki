@@ -6,7 +6,7 @@
 {
   "status": "success",
   "question": {
-    "id": 13,
+    "id": 34,
     "tags": [
       {
         "id": 6,
@@ -20,17 +20,17 @@
     "title": "Mock Question 2",
     "text": "Some interesting multiple choice questions.",
     "weight": 100,
-    "create_date": "2019-05-28T01:35:03.512695Z",
-    "last_modify_date": "2019-05-28T01:35:03.512708Z",
+    "create_date": "2019-05-28T02:30:53.502501Z",
+    "last_modify_date": "2019-05-28T02:30:53.502515Z",
     "author": null,
     "quizzes": [],
     "responses": [
       {
-        "id": 26,
+        "id": 70,
         "answers": [
           {
-            "text": "Blue",
-            "grade": 0.0,
+            "text": "red",
+            "grade": 50.0,
             "comment": null
           },
           {
@@ -39,8 +39,8 @@
             "comment": null
           },
           {
-            "text": "red",
-            "grade": 50.0,
+            "text": "Blue",
+            "grade": 0.0,
             "comment": null
           }
         ],
@@ -57,18 +57,19 @@
           "max_tries": 3,
           "policy": "average"
         },
-        "question": 13,
+        "question": 34,
         "type": {
-          "max_length": null,
+          "single": true,
+          "dropdown": false,
           "name": "string"
         }
       },
       {
-        "id": 27,
+        "id": 71,
         "answers": [
           {
-            "text": "Blue",
-            "grade": -50.0,
+            "text": "red",
+            "grade": 50.0,
             "comment": null
           },
           {
@@ -77,8 +78,8 @@
             "comment": null
           },
           {
-            "text": "red",
-            "grade": 50.0,
+            "text": "Blue",
+            "grade": -50.0,
             "comment": null
           }
         ],
@@ -95,18 +96,19 @@
           "max_tries": 3,
           "policy": "average"
         },
-        "question": 13,
+        "question": 34,
         "type": {
-          "max_length": null,
+          "single": false,
+          "dropdown": false,
           "name": "string"
         }
       },
       {
-        "id": 28,
+        "id": 72,
         "answers": [
           {
-            "text": "Blue",
-            "grade": -50.0,
+            "text": "red",
+            "grade": 50.0,
             "comment": null
           },
           {
@@ -115,8 +117,8 @@
             "comment": null
           },
           {
-            "text": "red",
-            "grade": 50.0,
+            "text": "Blue",
+            "grade": -50.0,
             "comment": null
           }
         ],
@@ -133,9 +135,10 @@
           "max_tries": 3,
           "policy": "average"
         },
-        "question": 13,
+        "question": 34,
         "type": {
-          "max_length": null,
+          "single": false,
+          "dropdown": true,
           "name": "string"
         }
       }
