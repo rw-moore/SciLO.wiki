@@ -4,29 +4,27 @@
 
 ```json
 {
-  "status": "success",
-  "question": {
-    "id": 34,
+    "id": 3,
     "tags": [
       {
-        "id": 6,
+        "id": 1,
         "name": "fun"
       },
       {
-        "id": 7,
+        "id": 2,
         "name": "color"
       }
     ],
     "title": "Mock Question 2",
     "text": "Some interesting multiple choice questions.",
     "weight": 100,
-    "create_date": "2019-05-28T02:30:53.502501Z",
-    "last_modify_date": "2019-05-28T02:30:53.502515Z",
+    "create_date": "2019-05-30T02:34:27.660744Z",
+    "last_modify_date": "2019-05-30T02:34:27.660754Z",
     "author": null,
     "quizzes": [],
     "responses": [
       {
-        "id": 70,
+        "id": 7,
         "answers": [
           {
             "text": "red",
@@ -44,7 +42,7 @@
             "comment": null
           }
         ],
-        "name": "r1",
+        "index": 0,
         "text": "Select 'Red'",
         "weight": 100,
         "algorithm": {
@@ -57,7 +55,7 @@
           "max_tries": 3,
           "policy": "average"
         },
-        "question": 34,
+        "question": 3,
         "type": {
           "single": true,
           "dropdown": false,
@@ -65,7 +63,7 @@
         }
       },
       {
-        "id": 71,
+        "id": 8,
         "answers": [
           {
             "text": "red",
@@ -83,7 +81,7 @@
             "comment": null
           }
         ],
-        "name": "r2",
+        "index": 1,
         "text": "Select red color",
         "weight": 100,
         "algorithm": {
@@ -96,7 +94,7 @@
           "max_tries": 3,
           "policy": "average"
         },
-        "question": 34,
+        "question": 3,
         "type": {
           "single": false,
           "dropdown": false,
@@ -104,7 +102,7 @@
         }
       },
       {
-        "id": 72,
+        "id": 9,
         "answers": [
           {
             "text": "red",
@@ -122,7 +120,7 @@
             "comment": null
           }
         ],
-        "name": "r3",
+        "index": 2,
         "text": "Select red color",
         "weight": 100,
         "algorithm": {
@@ -135,7 +133,7 @@
           "max_tries": 3,
           "policy": "average"
         },
-        "question": 34,
+        "question": 3,
         "type": {
           "single": false,
           "dropdown": true,
@@ -144,17 +142,26 @@
       }
     ]
   }
-}
 ```
 
 </p>
 </details>
 
 
-<details><summary>CREATE A QUESTION</summary>
+<details><summary>GET api/questions</summary>
 <p>
 
-**POST /question/**
+**get all questions**
+
+</p>
+
+</details>
+
+<details><summary>POST api/questions</summary>
+
+<p>
+
+**create a question**
 
 ```json
 {
@@ -170,7 +177,6 @@
   ],
   "responses": [
     {
-      "name": "r1",
       "type": {
         "name": "multiple",
         "single": true,
@@ -193,7 +199,6 @@
       ]
     },
     {
-      "name": "r2",
       "type": {
         "name": "multiple",
         "single": false,
@@ -216,7 +221,6 @@
       ]
     },
     {
-      "name": "r3",
       "type": {
         "name": "multiple",
         "single": false,
@@ -244,6 +248,41 @@
 
 </p>
 </details>
+
+
+
+<details><summary>GET /api/questions/{id}</summary>
+<p>
+
+**get a questions by id**
+
+</p>
+</details>
+
+
+<details><summary>PUT /api/questions/{id}</summary>
+<p>
+
+**update a question by id**
+
+`request.body` is same as `POST /api/questions`
+
+**NOTE:** only allow a complete replacement of a question
+
+</p>
+</details>
+
+
+<details><summary>DELETE /api/questions/{id}</summary>
+<p>
+
+**delete a question by id**
+
+</p>
+</details>
+
+
+
 
 <details><summary>TEMPLATE</summary>
 <p>
