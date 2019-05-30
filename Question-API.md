@@ -267,7 +267,59 @@
 
 `request.body` is same as `POST /api/questions`
 
-**NOTE:** allow a complete or partial replacement of a question 👍 
+**NOTE:** allow a complete or partial replacement of a question 👍
+
+### HINT
+
+You can always update the whole question by`PATCH`.
+Since `PATCH` is a partially updating method,  If you want to set some field as null, you always need to provide null value.
+For example, you want to reset `question.responses` as `[ ]`
+you need to 
+```
+{
+...
+"responses" : [ ]
+...
+}
+```
+
+**NOTE:** you can partially update question.
+For example, you can
+```
+{
+"title": "Mock Question 2 new",
+}
+
+```
+ to change the `title` only.
+
+**BUT** for the nested field like `TAG`, `RESPONSE`
+You can partially update the whole `RESPONSE` field but not a specific sub-field in `RESPONSE`
+For example, currently `question.tags` has two `TAG`, one is `fun` another is `color`.
+You can 
+```
+  "tags": [
+    {
+      "name": "fun new"
+    },
+    {
+      "name": "color"
+    }
+  ],
+```
+
+to partial update whole `question.tags` only. 👍 
+
+But you can't partially update the tag `fun`  to `fun new`, even you give the `id` (`id` will be ignored)
+```
+  "tags": [
+    {
+     "id": 1,
+      "name": "fun new"
+    }
+  ],
+```
+This will make `question.tags` only contains one `tag` 👎 
 
 </p>
 </details>
