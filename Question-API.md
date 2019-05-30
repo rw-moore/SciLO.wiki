@@ -260,14 +260,14 @@
 </details>
 
 
-<details><summary>PUT /api/questions/{id}</summary>
+<details><summary>PATCH /api/questions/{id}</summary>
 <p>
 
 **update a question by id**
 
 `request.body` is same as `POST /api/questions`
 
-**NOTE:** only allow a complete replacement of a question
+**NOTE:** allow a complete or partial replacement of a question 👍 
 
 </p>
 </details>
