@@ -19,7 +19,7 @@
 
 `questions`: `Question[]`
 
-`options`: ``
+`options`: `dict`
 
 `show_solution_date`: `date|str`
 
