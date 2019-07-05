@@ -5,56 +5,27 @@
 ```json
 {
     "author": null,
-    "id": 41,
-    "create_date": "2019-06-04T06:04:08.245875Z",
-    "title": "Mock Question 2",
-    "variables": [
-      {
-        "name": "v1",
-        "type": {
-          "name": "fix-single",
-          "value": "fixed string"
-        }
-      },
-      {
-        "name": "v11",
-        "type": {
-          "name": "fix-single",
-          "value": "fixed string2"
-        }
-      },
-      {
-        "name": "v3",
-        "type": {
-          "name": "fix-list",
-          "values": [
-            "1",
-            "2",
-            "3",
-            4
-          ]
-        }
-      }
-    ],
-    "text": "Some interesting multiple choice questions.",
-    "last_modify_date": "2019-06-04T06:04:08.245885Z",
+    "id": 2,
     "quizzes": [],
+    "title": "Mock Question 2",
+    "variables": [],
+    "last_modify_date": "2019-07-05T22:11:07.149006Z",
     "responses": [
       {
         "grade_policy": {
           "max_tries": 3,
-          "policy": "average",
-          "penalty_per_try": 0,
-          "penalty_type": "int"
+          "free_tries": 1,
+          "penalty_per_try": 10,
+          "policy": "max"
         },
-        "id": 82,
+        "id": 6,
         "mark": 100,
-        "question": 41,
+        "question": 2,
         "text": "Select 'Red'",
         "answers": [
           {
-            "grade": 0,
-            "text": "Blue",
+            "grade": 50,
+            "text": "red",
             "comment": null
           },
           {
@@ -63,8 +34,8 @@
             "comment": null
           },
           {
-            "grade": 50,
-            "text": "red",
+            "grade": 0,
+            "text": "Blue",
             "comment": null
           }
         ],
@@ -73,25 +44,105 @@
           "ignore_case": false
         },
         "type": {
-          "name": "string"
+          "name": "multiple",
+          "single": true,
+          "dropdown": false
         },
         "index": 0
       },
       {
         "grade_policy": {
           "max_tries": 3,
-          "policy": "average",
+          "free_tries": 0,
           "penalty_per_try": 0,
-          "penalty_type": "int"
+          "policy": "average"
         },
-        "id": 83,
+        "id": 7,
         "mark": 100,
-        "question": 41,
+        "question": 2,
+        "text": "Select 'Red'",
+        "answers": [
+          {
+            "grade": 50,
+            "text": "red",
+            "comment": null
+          },
+          {
+            "grade": 100,
+            "text": "Red",
+            "comment": null
+          },
+          {
+            "grade": 0,
+            "text": "Blue",
+            "comment": null
+          }
+        ],
+        "algorithm": {
+          "name": "string",
+          "ignore_case": false
+        },
+        "type": {
+          "name": "multiple",
+          "single": true,
+          "dropdown": false
+        },
+        "index": 1
+      },
+      {
+        "grade_policy": {
+          "max_tries": 3,
+          "free_tries": 0,
+          "penalty_per_try": 0,
+          "policy": "average"
+        },
+        "id": 8,
+        "mark": 100,
+        "question": 2,
+        "text": "Select 'Red'",
+        "answers": [
+          {
+            "grade": 50,
+            "text": "red",
+            "comment": null
+          },
+          {
+            "grade": 100,
+            "text": "Red",
+            "comment": null
+          },
+          {
+            "grade": 0,
+            "text": "Blue",
+            "comment": null
+          }
+        ],
+        "algorithm": {
+          "name": "string",
+          "ignore_case": false
+        },
+        "type": {
+          "name": "multiple",
+          "single": true,
+          "dropdown": false
+        },
+        "index": 2
+      },
+      {
+        "grade_policy": {
+          "max_tries": 3,
+          "free_tries": 0,
+          "penalty_per_try": 0,
+          "policy": "average"
+        },
+        "id": 9,
+        "mark": 100,
+        "question": 2,
         "text": "Select red color",
         "answers": [
           {
-            "grade": -50,
-            "text": "Blue",
+            "grade": 50,
+            "text": "red",
             "comment": null
           },
           {
@@ -100,8 +151,8 @@
             "comment": null
           },
           {
-            "grade": 50,
-            "text": "red",
+            "grade": -50,
+            "text": "Blue",
             "comment": null
           }
         ],
@@ -114,23 +165,23 @@
           "single": false,
           "dropdown": false
         },
-        "index": 1
+        "index": 3
       },
       {
         "grade_policy": {
           "max_tries": 3,
-          "policy": "average",
+          "free_tries": 0,
           "penalty_per_try": 0,
-          "penalty_type": "int"
+          "policy": "average"
         },
-        "id": 84,
+        "id": 10,
         "mark": 100,
-        "question": 41,
+        "question": 2,
         "text": "Select red color",
         "answers": [
           {
-            "grade": -50,
-            "text": "Blue",
+            "grade": 50,
+            "text": "red",
             "comment": null
           },
           {
@@ -139,8 +190,8 @@
             "comment": null
           },
           {
-            "grade": 50,
-            "text": "red",
+            "grade": -50,
+            "text": "Blue",
             "comment": null
           }
         ],
@@ -153,7 +204,7 @@
           "single": false,
           "dropdown": true
         },
-        "index": 2
+        "index": 4
       }
     ],
     "tags": [
@@ -167,6 +218,7 @@
       }
     ]
   }
+}
 ```
 
 </p>
