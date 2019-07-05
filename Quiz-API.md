@@ -1,4 +1,4 @@
-<details><summary>Quiz structure</summary>
+<details><summary>QUIZ STRUCTURE</summary>
 <p>
 
 `id` : `int`
@@ -21,5 +21,13 @@
 
 `options`: ``
 
+`show_solution_date`: `date|str`
+
 </p>
 </details>
+
+
+available APIs for quiz:
+1. GET/POST/PATCH api/quiz
+2. PUT/PATCH/DELETE api/quiz/{id}
+3. GET api/quiz/{id}/questions
