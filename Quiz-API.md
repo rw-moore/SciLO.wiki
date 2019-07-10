@@ -35,12 +35,6 @@
     "2019-07-04 12:27:11",
     "2019-07-06 12:27:11"
   ],
-  "grade-policy": {
-    "late-time": "2019-07-25 12:27:16",
-    "attempt-limit": 3,
-    "free-attempts": 1,
-    "method": "highest"
-  },
   "questions": [
     {
       "id": "4",
