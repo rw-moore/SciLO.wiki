@@ -19,7 +19,7 @@
 
 `show_solution_date`: `date|str`
 
-`later_time`: `date`
+`late_time`: `date`
 
 </p>
 </details>
