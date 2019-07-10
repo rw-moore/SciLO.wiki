@@ -37,16 +37,22 @@
   ],
   "questions": [
     {
-      "id": "4",
+      "id": "1",
       "mark": "50"
     },
     {
-      "id": "3",
+      "id": "2",
       "mark": "100"
     }
   ],
   "show_solution_date": "2019-07-10 12:27:11",
-  "later_time": "2019-08-10 12:27:11"
+  "late_time": "2019-08-10 12:27:11",
+  "options": {
+    "max_tries": 3,
+    "free_tries": 0,
+    "penalty_per_try": 0,
+    "policy": "average"
+  }
 }
 ```
 
