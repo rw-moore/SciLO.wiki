@@ -1,25 +1,6 @@
 <details><summary>QUIZ STRUCTURE</summary>
 <p>
 
-`id` : `int`
-
-`title`: `str`
-
-`last_modify_date`: `date|str`
-
-`bonus`: `int`
-
-`start_end_time`: `[date|str|null, date|str|null]`
-
-`author` `User`
-
-`questions`: `Question[]`
-
-`options`: `dict`
-
-`show_solution_date`: `date|str`
-
-`late_time`: `date`
 
 </p>
 </details>
