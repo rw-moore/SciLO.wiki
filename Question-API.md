@@ -37,21 +37,9 @@
       "responses": [
         {
           "id": 141,
-          "answers": [],
-          "grade_policy": {
-            "penalty_per_try": 0,
-            "max_tries": 3,
-            "free_tries": 0,
-            "policy": "max"
-          },
-          "algorithm": {
-            "ignore_case": false,
-            "name": "string"
-          },
           "index": 0,
           "text": "Enter 'Red'",
           "identifier": "_input",
-          "mark": 100,
           "patterntype": "Custom",
           "pattern": "",
           "patternflag": "",
@@ -80,35 +68,16 @@
               "comment": ""
             }
           ],
-          "grade_policy": {
-            "penalty_per_try": 0,
-            "max_tries": 3,
-            "free_tries": 0,
-            "policy": "max"
-          },
-          "algorithm": {
-            "ignore_case": false,
-            "name": "string"
-          },
           "index": 1,
           "text": "Select 'Red'",
           "identifier": "_multChoice1",
           "mark": 100,
-          "patterntype": null,
-          "pattern": null,
-          "patternflag": null,
-          "patternfeedback": null,
           "question": 71,
           "type": {
             "name": "multiple",
             "single": true,
             "dropdown": true
           },
-          "choices": [
-            "red",
-            "Red",
-            "Blue"
-          ]
         },
         {
           "id": 134,
@@ -129,35 +98,16 @@
               "comment": ""
             }
           ],
-          "grade_policy": {
-            "penalty_per_try": 0,
-            "max_tries": 3,
-            "free_tries": 0,
-            "policy": "max"
-          },
-          "algorithm": {
-            "ignore_case": false,
-            "name": "string"
-          },
           "index": 2,
           "text": "Select 'Red'",
           "identifier": "_multChoice2",
           "mark": 100,
-          "patterntype": null,
-          "pattern": null,
-          "patternflag": null,
-          "patternfeedback": null,
           "question": 71,
           "type": {
             "name": "multiple",
             "single": true,
             "dropdown": false
           },
-          "choices": [
-            "red",
-            "Red",
-            "Blue"
-          ]
         },
         {
           "id": 136,
@@ -178,35 +128,16 @@
               "comment": ""
             }
           ],
-          "grade_policy": {
-            "penalty_per_try": 0,
-            "max_tries": 3,
-            "free_tries": 0,
-            "policy": "max"
-          },
-          "algorithm": {
-            "ignore_case": false,
-            "name": "string"
-          },
           "index": 3,
           "text": "Select all 'red'",
           "identifier": "_multChoice3",
           "mark": 100,
-          "patterntype": null,
-          "pattern": null,
-          "patternflag": null,
-          "patternfeedback": null,
           "question": 71,
           "type": {
             "name": "multiple",
             "single": false,
             "dropdown": true
           },
-          "choices": [
-            "red",
-            "Red",
-            "Blue"
-          ]
         },
         {
           "id": 137,
@@ -227,35 +158,16 @@
               "comment": ""
             }
           ],
-          "grade_policy": {
-            "penalty_per_try": 0,
-            "max_tries": 3,
-            "free_tries": 0,
-            "policy": "max"
-          },
-          "algorithm": {
-            "ignore_case": false,
-            "name": "string"
-          },
           "index": 4,
           "text": "Select all 'red'",
           "identifier": "_multChoice4",
           "mark": 100,
-          "patterntype": null,
-          "pattern": null,
-          "patternflag": null,
-          "patternfeedback": null,
           "question": 71,
           "type": {
             "name": "multiple",
             "single": false,
             "dropdown": false
           },
-          "choices": [
-            "red",
-            "Red",
-            "Blue"
-          ]
         }
       ],
       "tree": {
