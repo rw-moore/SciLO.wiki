@@ -28,7 +28,7 @@ Format of GradePolicy object
 |-----|------|------|---------|
 | max_tries | integer | The maximum amount of tries the student should have on the question | 3 |
 | free_tries | integer | How many tries the student gets before they receive a penalty | 1 |
-|penalty_per_try | integer | The percentage that should be deducted for each try after they run out of free_tries | 20 |
+| penalty_per_try | integer | The percentage that should be deducted for each try after they run out of free_tries | 20 |
 
 Format of Tag object
 | Key | Type | Info | Example |
@@ -40,15 +40,14 @@ Format of Variable object
 | Key | Type | Info | Example |
 |-----|------|------|---------|
 | type | string | Encodes information about what this object contains (in current system it should always be "script") | "script" |
-value | string | The string representation of the script for the question. | "" |
-language | string | The language the script is written in | "sage" |
+| value | string | The string representation of the script for the question. | "" |
+| language | string | The language the script is written in | "sage" |
 
 Format of Response object
 | Key | Type | Info | Example |
 |-----|------|------|---------|
 | id | integer | id for the response object in the backend (will be overwritten by the backend) | 1 |
 | answers | Array | Array of answer JSON objects, only used for multiple choice questions | [] |
-| algorithm | Algorithm | Algorithm JSON object containing information about the comparison algorithm used for the question (not in use currently) | {} |
 | index | integer | position of this field within the question | 1 |
 | text | string | String that will be displayed beside the response field in the question | "" |
 | identifier | string | string to represent the field within the question script and tree | "_value" |
@@ -59,7 +58,6 @@ Format of Response object
 | patternfeedback | string | feedback shown to the student if their response doesn't match the regex of the pattern | "" |
 | question | integer | The question this response field belongs to (will be filled by the backend) | 1 |
 | type | Type | Type JSON object containing additional information about the response | {} |
-| choices | Array | Array of the text for each answer for multiple choice fields | [] |
 
 Format of Answer objects
 | Key | Type | Info | Example |
@@ -68,11 +66,6 @@ Format of Answer objects
 | grade | number | Grade given if the student selects this option | 1.5 |
 | comment | string | feedback given if the student selects this option | "" |
 
-Format of Algorithm object (any instances of this should use the example values)
-| Key | Type | Info | Example |
-|-----|------|------|---------|
-| ignore_case | boolean | Should the algorithm ignore the capitalization of the student answer | false |
-| name | string | name of the comparison algorithm | "string" |
 
 Format of Type object
 | Key | Type | Info | Example |
