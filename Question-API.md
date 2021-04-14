@@ -176,7 +176,6 @@
         "policy": "sum",
         "children": [
           {
-            "key": "0-0-0",
             "bool": true,
             "type": 1,
             "title": "_input == \"Red\"",
@@ -186,7 +185,6 @@
             },
             "children": [
               {
-                "key": "0-0-0-0",
                 "bool": true,
                 "type": 0,
                 "score": 100,
@@ -198,7 +196,6 @@
                 "feedback": "You got it right!"
               },
               {
-                "key": "0-0-0-2",
                 "bool": false,
                 "type": 1,
                 "title": "_input == \"red\"",
@@ -208,7 +205,6 @@
                 },
                 "children": [
                   {
-                    "key": "0-0-0-2-0",
                     "bool": true,
                     "type": 0,
                     "score": 50,
@@ -230,7 +226,6 @@
             }
           },
           {
-            "key": "0-0-1",
             "bool": true,
             "type": 2,
             "title": "Score mult 1",
@@ -241,7 +236,6 @@
             "identifier": "_multChoice1"
           },
           {
-            "key": "0-0-2",
             "bool": true,
             "type": 2,
             "title": "score mult 2",
@@ -252,7 +246,6 @@
             "identifier": "_multChoice2"
           },
           {
-            "key": "0-0-3",
             "bool": true,
             "type": 1,
             "title": "len(_multChoice3) != 3",
@@ -262,7 +255,6 @@
             },
             "children": [
               {
-                "key": "0-0-3-0",
                 "bool": true,
                 "type": 2,
                 "title": "score mult 4",
@@ -279,7 +271,6 @@
             }
           },
           {
-            "key": "0-0-0-1",
             "bool": true,
             "type": 1,
             "title": "len(_multChoice4) != 3",
@@ -289,7 +280,6 @@
             },
             "children": [
               {
-                "key": "0-0-0-1-0",
                 "bool": true,
                 "type": 2,
                 "title": "score mult 5",
