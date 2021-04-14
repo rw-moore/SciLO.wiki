@@ -77,7 +77,7 @@
             "name": "multiple",
             "single": true,
             "dropdown": true
-          },
+          }
         },
         {
           "id": 134,
@@ -107,7 +107,7 @@
             "name": "multiple",
             "single": true,
             "dropdown": false
-          },
+          }
         },
         {
           "id": 136,
@@ -137,7 +137,7 @@
             "name": "multiple",
             "single": false,
             "dropdown": true
-          },
+          }
         },
         {
           "id": 137,
@@ -167,7 +167,7 @@
             "name": "multiple",
             "single": false,
             "dropdown": false
-          },
+          }
         }
       ],
       "tree": {
