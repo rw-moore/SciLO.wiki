@@ -26,9 +26,9 @@ Format of Question JSON object
 Format of GradePolicy object
 | Key | Type | Info | Example |
 |-----|------|------|---------|
-| max_tries | integer | The maximum amount of tries the student should have on the question | 3 |
-| free_tries | integer | How many tries the student gets before they receive a penalty | 1 |
-| penalty_per_try | integer | The percentage that should be deducted for each try after they run out of free_tries | 20 |
+| max_tries | integer | The maximum number of tries the student could have on the question | 3 |
+| free_tries | integer | The number of tries the student gets before a penalty is applied | 1 |
+| penalty_per_try | integer | The percentage that should be deducted for each try beyond the number of free_tries | 20 |
 
 Format of Tag object
 | Key | Type | Info | Example |
@@ -83,18 +83,10 @@ This is the data present in all nodes, each node may have additional properties 
 | name | string | Only present in root. | "tree" |
 | type | integer | What type of node this is (-1:root, 1:decision, 2:score, 3:score mult choice) | -1 |
 | policy | string | How to combine the scores for this node's children ("sum", "max", "min") | "sum" |
-| key | string | Where this node is in the tree. Explained below. | "0-0-0" |
 | children | Array | Array of QuestionTree objects | [] |
 | bool | boolean | Which parent branch leads to this node (ignored by direct children of the root) | true |
 
-Format of keys in the tree.
-```
-"0-0"
-|       \
-"0-0-0"  "0-0-1"
-          |
-         "0-0-1-0"
-```
+
 Format of Score Nodes.
 | Key | Type | Info | Example |
 |-----|------|------|---------|
