@@ -4,220 +4,397 @@
 
 ```json
 {
-    "author": null,
-    "id": 2,
-    "quizzes": [],
-    "title": "Mock Question 2",
-    "variables": [],
-    "last_modify_date": "2019-07-05T22:11:07.149006Z",
-    "responses": [
-      {
-        "grade_policy": {
-          "max_tries": 3,
-          "free_tries": 1,
-          "penalty_per_try": 10,
-          "policy": "max"
-        },
-        "id": 6,
-        "mark": 100,
-        "question": 2,
-        "text": "Select 'Red'",
-        "answers": [
-          {
-            "grade": 50,
-            "text": "red",
-            "comment": null
-          },
-          {
-            "grade": 100,
-            "text": "Red",
-            "comment": null
-          },
-          {
-            "grade": 0,
-            "text": "Blue",
-            "comment": null
-          }
-        ],
-        "algorithm": {
-          "name": "string",
-          "ignore_case": false
-        },
-        "type": {
-          "name": "multiple",
-          "single": true,
-          "dropdown": false
-        },
-        "index": 0
+      "id": 71,
+      "title": "Mock Question 2",
+      "text": "",
+      "create_date": "2021-04-08T23:04:00Z",
+      "last_modify_date": "2021-04-13T17:56:43Z",
+      "author": "instructor email: instructor@test.ca",
+      "grade_policy": {
+        "max_tries": 3,
+        "free_tries": 1,
+        "penalty_per_try": 10
       },
-      {
-        "grade_policy": {
-          "max_tries": 3,
-          "free_tries": 0,
-          "penalty_per_try": 0,
-          "policy": "average"
+      "in_quiz": false,
+      "course": null,
+      "quizzes": [],
+      "mark": 500,
+      "tags": [
+        {
+          "id": 4,
+          "name": "fun"
         },
-        "id": 7,
-        "mark": 100,
-        "question": 2,
-        "text": "Select 'Red'",
-        "answers": [
-          {
-            "grade": 50,
-            "text": "red",
-            "comment": null
-          },
-          {
-            "grade": 100,
-            "text": "Red",
-            "comment": null
-          },
-          {
-            "grade": 0,
-            "text": "Blue",
-            "comment": null
-          }
-        ],
-        "algorithm": {
-          "name": "string",
-          "ignore_case": false
-        },
-        "type": {
-          "name": "multiple",
-          "single": true,
-          "dropdown": false
-        },
-        "index": 1
+        {
+          "id": 5,
+          "name": "Color"
+        }
+      ],
+      "variables": {
+        "type": "script",
+        "value": "",
+        "language": "sage"
       },
-      {
-        "grade_policy": {
-          "max_tries": 3,
-          "free_tries": 0,
-          "penalty_per_try": 0,
-          "policy": "average"
-        },
-        "id": 8,
-        "mark": 100,
-        "question": 2,
-        "text": "Select 'Red'",
-        "answers": [
-          {
-            "grade": 50,
-            "text": "red",
-            "comment": null
+      "responses": [
+        {
+          "id": 141,
+          "answers": [],
+          "grade_policy": {
+            "penalty_per_try": 0,
+            "max_tries": 3,
+            "free_tries": 0,
+            "policy": "max"
           },
-          {
-            "grade": 100,
-            "text": "Red",
-            "comment": null
+          "algorithm": {
+            "ignore_case": false,
+            "name": "string"
           },
-          {
-            "grade": 0,
-            "text": "Blue",
-            "comment": null
+          "index": 0,
+          "text": "Enter 'Red'",
+          "identifier": "_input",
+          "mark": 100,
+          "patterntype": "Custom",
+          "pattern": "",
+          "patternflag": "",
+          "patternfeedback": "",
+          "question": 71,
+          "type": {
+            "name": "tree"
           }
-        ],
-        "algorithm": {
-          "name": "string",
-          "ignore_case": false
         },
-        "type": {
-          "name": "multiple",
-          "single": true,
-          "dropdown": false
+        {
+          "id": 133,
+          "answers": [
+            {
+              "text": "red",
+              "grade": 50,
+              "comment": ""
+            },
+            {
+              "text": "Red",
+              "grade": 100,
+              "comment": ""
+            },
+            {
+              "text": "Blue",
+              "grade": 0,
+              "comment": ""
+            }
+          ],
+          "grade_policy": {
+            "penalty_per_try": 0,
+            "max_tries": 3,
+            "free_tries": 0,
+            "policy": "max"
+          },
+          "algorithm": {
+            "ignore_case": false,
+            "name": "string"
+          },
+          "index": 1,
+          "text": "Select 'Red'",
+          "identifier": "_multChoice1",
+          "mark": 100,
+          "patterntype": null,
+          "pattern": null,
+          "patternflag": null,
+          "patternfeedback": null,
+          "question": 71,
+          "type": {
+            "name": "multiple",
+            "single": true,
+            "dropdown": true
+          },
+          "choices": [
+            "red",
+            "Red",
+            "Blue"
+          ]
         },
-        "index": 2
-      },
-      {
-        "grade_policy": {
-          "max_tries": 3,
-          "free_tries": 0,
-          "penalty_per_try": 0,
-          "policy": "average"
+        {
+          "id": 134,
+          "answers": [
+            {
+              "text": "red",
+              "grade": 50,
+              "comment": ""
+            },
+            {
+              "text": "Red",
+              "grade": 100,
+              "comment": ""
+            },
+            {
+              "text": "Blue",
+              "grade": 0,
+              "comment": ""
+            }
+          ],
+          "grade_policy": {
+            "penalty_per_try": 0,
+            "max_tries": 3,
+            "free_tries": 0,
+            "policy": "max"
+          },
+          "algorithm": {
+            "ignore_case": false,
+            "name": "string"
+          },
+          "index": 2,
+          "text": "Select 'Red'",
+          "identifier": "_multChoice2",
+          "mark": 100,
+          "patterntype": null,
+          "pattern": null,
+          "patternflag": null,
+          "patternfeedback": null,
+          "question": 71,
+          "type": {
+            "name": "multiple",
+            "single": true,
+            "dropdown": false
+          },
+          "choices": [
+            "red",
+            "Red",
+            "Blue"
+          ]
         },
-        "id": 9,
-        "mark": 100,
-        "question": 2,
-        "text": "Select red color",
-        "answers": [
+        {
+          "id": 136,
+          "answers": [
+            {
+              "text": "red",
+              "grade": 50,
+              "comment": ""
+            },
+            {
+              "text": "Red",
+              "grade": 50,
+              "comment": ""
+            },
+            {
+              "text": "Blue",
+              "grade": 0,
+              "comment": ""
+            }
+          ],
+          "grade_policy": {
+            "penalty_per_try": 0,
+            "max_tries": 3,
+            "free_tries": 0,
+            "policy": "max"
+          },
+          "algorithm": {
+            "ignore_case": false,
+            "name": "string"
+          },
+          "index": 3,
+          "text": "Select all 'red'",
+          "identifier": "_multChoice3",
+          "mark": 100,
+          "patterntype": null,
+          "pattern": null,
+          "patternflag": null,
+          "patternfeedback": null,
+          "question": 71,
+          "type": {
+            "name": "multiple",
+            "single": false,
+            "dropdown": true
+          },
+          "choices": [
+            "red",
+            "Red",
+            "Blue"
+          ]
+        },
+        {
+          "id": 137,
+          "answers": [
+            {
+              "text": "red",
+              "grade": 50,
+              "comment": "feedback1"
+            },
+            {
+              "text": "Red",
+              "grade": 50,
+              "comment": "feedback2"
+            },
+            {
+              "text": "Blue",
+              "grade": -50,
+              "comment": ""
+            }
+          ],
+          "grade_policy": {
+            "penalty_per_try": 0,
+            "max_tries": 3,
+            "free_tries": 0,
+            "policy": "max"
+          },
+          "algorithm": {
+            "ignore_case": false,
+            "name": "string"
+          },
+          "index": 4,
+          "text": "Select all 'red'",
+          "identifier": "_multChoice4",
+          "mark": 100,
+          "patterntype": null,
+          "pattern": null,
+          "patternflag": null,
+          "patternfeedback": null,
+          "question": 71,
+          "type": {
+            "name": "multiple",
+            "single": false,
+            "dropdown": false
+          },
+          "choices": [
+            "red",
+            "Red",
+            "Blue"
+          ]
+        }
+      ],
+      "tree": {
+        "name": "tree",
+        "type": -1,
+        "policy": "sum",
+        "children": [
           {
-            "grade": 50,
-            "text": "red",
-            "comment": null
+            "key": "0-0-0",
+            "bool": true,
+            "type": 1,
+            "title": "_input == \"Red\"",
+            "policy": {
+              "true": "sum",
+              "false": "sum"
+            },
+            "children": [
+              {
+                "key": "0-0-0-0",
+                "bool": true,
+                "type": 0,
+                "score": 100,
+                "title": "Correct Answer",
+                "policy": {
+                  "true": "sum",
+                  "false": "sum"
+                },
+                "feedback": "You got it right!"
+              },
+              {
+                "key": "0-0-0-2",
+                "bool": false,
+                "type": 1,
+                "title": "_input == \"red\"",
+                "policy": {
+                  "true": "sum",
+                  "false": "sum"
+                },
+                "children": [
+                  {
+                    "key": "0-0-0-2-0",
+                    "bool": true,
+                    "type": 0,
+                    "score": 50,
+                    "title": "spelling mistake",
+                    "policy": {
+                      "true": "sum",
+                      "false": "sum"
+                    },
+                    "feedback": "Almost. Check your capitalization."
+                  }
+                ],
+                "feedback": {
+                  "error": "An Error occurred during execution."
+                }
+              }
+            ],
+            "feedback": {
+              "error": "An Error occurred during execution."
+            }
           },
           {
-            "grade": 50,
-            "text": "Red",
-            "comment": null
+            "key": "0-0-1",
+            "bool": true,
+            "type": 2,
+            "title": "Score mult 1",
+            "policy": {
+              "true": "sum",
+              "false": "sum"
+            },
+            "identifier": "_multChoice1"
           },
           {
-            "grade": -50,
-            "text": "Blue",
-            "comment": null
+            "key": "0-0-2",
+            "bool": true,
+            "type": 2,
+            "title": "score mult 2",
+            "policy": {
+              "true": "sum",
+              "false": "sum"
+            },
+            "identifier": "_multChoice2"
+          },
+          {
+            "key": "0-0-3",
+            "bool": true,
+            "type": 1,
+            "title": "len(_multChoice3) != 3",
+            "policy": {
+              "true": "sum",
+              "false": "sum"
+            },
+            "children": [
+              {
+                "key": "0-0-3-0",
+                "bool": true,
+                "type": 2,
+                "title": "score mult 4",
+                "policy": {
+                  "true": "sum",
+                  "false": "sum"
+                },
+                "identifier": "_multChoice3"
+              }
+            ],
+            "feedback": {
+              "error": "An Error occurred during execution.",
+              "false": "You cannot select all answers."
+            }
+          },
+          {
+            "key": "0-0-0-1",
+            "bool": true,
+            "type": 1,
+            "title": "len(_multChoice4) != 3",
+            "policy": {
+              "true": "sum",
+              "false": "sum"
+            },
+            "children": [
+              {
+                "key": "0-0-0-1-0",
+                "bool": true,
+                "type": 2,
+                "title": "score mult 5",
+                "policy": {
+                  "true": "sum",
+                  "false": "sum"
+                },
+                "identifier": "_multChoice4"
+              }
+            ],
+            "feedback": {
+              "error": "An Error occurred during execution.",
+              "false": "You cannot select all answers."
+            }
           }
-        ],
-        "algorithm": {
-          "name": "string",
-          "ignore_case": false
-        },
-        "type": {
-          "name": "multiple",
-          "single": false,
-          "dropdown": false
-        },
-        "index": 3
+        ]
       },
-      {
-        "grade_policy": {
-          "max_tries": 3,
-          "free_tries": 0,
-          "penalty_per_try": 0,
-          "policy": "average"
-        },
-        "id": 10,
-        "mark": 100,
-        "question": 2,
-        "text": "Select red color",
-        "answers": [
-          {
-            "grade": 50,
-            "text": "red",
-            "comment": null
-          },
-          {
-            "grade": 50,
-            "text": "Red",
-            "comment": null
-          },
-          {
-            "grade": -50,
-            "text": "Blue",
-            "comment": null
-          }
-        ],
-        "algorithm": {
-          "name": "string",
-          "ignore_case": false
-        },
-        "type": {
-          "name": "multiple",
-          "single": false,
-          "dropdown": true
-        },
-        "index": 4
-      }
-    ],
-    "tags": [
-      {
-        "id": 1,
-        "name": "fun"
-      },
-      {
-        "id": 2,
-        "name": "color"
-      }
-    ]
-  }
 }
 ```
 
